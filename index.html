@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="Infinite World, a procedural RPG adventure." />
+    <meta itemprop="name" content="Infinite World" />
+    <meta itemprop="image" content="/social/share-1200x630.png" />
+    <link rel="icon" href="/favicon.ico" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&family=Orbitron:wght@500&display=swap"
+        rel="stylesheet" />
+    <title>Infinite World</title>
+    <link rel="stylesheet" href="./global.css">
+</head>
+
+<body>
+    <main id="app" aria-label="Infinite World">
+        <canvas id="vortex-canvas" aria-hidden="true"></canvas>
+
+        <!-- Title Screen -->
+        <div id="title-screen" class="screen active">
+            <h1 class="game-title">Infinite World</h1>
+            <p class="press-enter">Press any key to begin</p>
+        </div>
+
+        <!-- Main Menu -->
+        <div id="main-menu" class="screen">
+            <div class="menu-container">
+                <h1 className="menu-title">Infinite World</h1>
+                <div id="menu-description">
+                    <h2 class="menu-description">
+                        epic journey Begin Here
+                    </h2>
+                </div>
+            </div>
+            <div class="menu-buttons">
+                <div>
+                    <div id="newGameBtn">
+                        <button class="menu-button" id="new-game">Start New Adventure</button>
+                    </div>
+                </div>
+                <div>
+                    <div id="loadGameBtn">
+                        <button class="menu-button" id="load-game">Continue Journey</button>
+                    </div>
+                </div>
+                <div>
+                    <div id="settingsBtn">
+                        <button class="menu-button" id="settings">Game Settings</button>
+                    </div>
+                </div>
+                <div>
+                    <div id="exitBtn">
+                        <button class="menu-button" id="exit">Exit</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="version-info">v1.0.0</div>
+    </div>
+
+    <!-- Loading Screen -->
+    <div id="loading-screen" class="screen">
+        <div class="loader">
+            <div class="rune"></div>
+            <div class="rune"></div>
+            <div class="rune"></div>
+        </div>
+        <p>Summoning the realm...</p>
+    </div>
+
+    <!-- Settings Modal -->
+    <div id="settings-modal" class="modal">
+        <div class="modal-content">
+            <h2 class="settings-title">Settings</h2>
+            <div class="setting-item">
+                <label for="brightness">Brightness</label>
+                <div class="range-container">
+                    <span>☀️</span>
+                    <input type="range" id="brightness" name="brightness" min="50" max="150" value="100">
+                </div>
+            </div>
+            <div class="setting-item">
+                <label for="volume">Volume</label>
+                <div class="range-container">
+                    <span>🔊</span>
+                    <input type="range" id="volume" name="volume" min="0" max="100" value="80">
+                </div>
+            </div>
+            <div class="setting-item">
+                <label for="difficulty">Difficulty</label>
+                <div class="difficulty-options">
+                    <button class="difficulty-btn active" data-difficulty="easy">Easy</button>
+                    <button class="difficulty-btn" data-difficulty="medium">Medium</button>
+                    <button class="difficulty-btn" data-difficulty="hard">Hard</button>
+                </div>
+            </div>
+            <button id="close-settings" class="menu-button">Back</button>
+        </div>
+    </div>
+
+    <!-- Game Container -->
+    <div id="game" class="screen">
+        <div id="game-container" class="module"></div>
+    </div>
+
+    <script type="module" src="/src/main.jsx"></script>
+
+</body>
+
+</html>

@@ -1,0 +1,78 @@
+{
+  "name": "codespaces-react",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "@jniac/three-point-text-helper": "^1.0.8",
+    "@testing-library/jest-dom": "^5.16.5",
+    "@testing-library/react": "^13.4.0",
+    "@testing-library/user-event": "^14.4.3",
+    "dexie": "^3.2.7",
+    "events": "^3.3.0",
+    "express": "^5.2.1",
+    "framer-motion": "^12.23.24",
+    "gl-matrix": "^3.4.3",
+    "http": "^0.0.1-security",
+    "lil-gui": "^0.17.0",
+    "lucide-react": "^0.556.0",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "seedrandom": "^3.0.5",
+    "simplex-noise": "^3.0.1",
+    "stats.js": "^0.17.0",
+    "three": "^0.149.0",
+    "url": "^0.11.4",
+    "vite": "^4.1.0",
+    "vite-plugin-glsl": "^1.1.2",
+    "web-vitals": "^3.1.0",
+    "ws": "^8.18.3"
+  },
+  "overrides": {
+    "@svgr/webpack": "^8.0.1",
+    "@adobe/css-tools": "^4.3.1",
+    "postcss": "^8.4.31"
+  },
+  "scripts": {
+    "dev": "vite",
+    "start": "BROWSER=none WDS_SOCKET_PORT=0 vite --port 3000",
+    "prebuild": "node scripts/clean-build.mjs",
+    "build": "vite build",
+    "prebuild:prod": "node scripts/clean-build.mjs",
+    "build:prod": "vite build --config vite.config.production.js",
+    "preview": "vite preview",
+    "preview:prod": "vite preview --port 4173",
+    "test": "vitest",
+    "validate": "vitest --run src/Test/canonical-app.test.js src/GameFlow/__tests__/GameStates.test.js && node scripts/clean-build.mjs && vite build"
+  },
+  "eslintConfig": {
+    "extends": [
+      "react-app",
+      "react-app/jest"
+    ]
+  },
+  "browserslist": {
+    "production": [
+      ">0.2%",
+      "not dead",
+      "not op_mini all"
+    ],
+    "development": [
+      "last 1 chrome version",
+      "last 1 firefox version",
+      "last 1 safari version"
+    ]
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.7.0",
+    "autoprefixer": "^10.4.14",
+    "baseline-browser-mapping": "^2.10.34",
+    "eslint": "^9.39.1",
+    "fast-check": "^4.3.0",
+    "jsdom": "^26.1.0",
+    "tailwindcss": "^3.3.2",
+    "terser": "^5.44.1",
+    "vite": "^6.3.6",
+    "vitest": "^4.1.8"
+  }
+}
